@@ -1,0 +1,4 @@
+global:
+  configMapName: filemorph-configmap
+  configServerURL: configserver:http://configserver:8071/
+  discoveryServerURL: 'http://spring-cloud-kubernetes-discoveryserver:80/'

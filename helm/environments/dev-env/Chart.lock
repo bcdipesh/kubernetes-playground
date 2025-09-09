@@ -1,0 +1,15 @@
+dependencies:
+- name: filemorph-common
+  repository: file://../../filemorph-common
+  version: 0.1.0
+- name: configserver
+  repository: file://../../filemorph-services/configserver
+  version: 0.1.0
+- name: images-api
+  repository: file://../../filemorph-services/images-api
+  version: 0.1.0
+- name: gatewayserver
+  repository: file://../../filemorph-services/gatewayserver
+  version: 0.1.0
+digest: sha256:959c7981e2e61188ee9ed10b8f0acda40ccf4785558809b87e320d91b11973e1
+generated: "2025-09-07T23:20:26.902478785-04:00"

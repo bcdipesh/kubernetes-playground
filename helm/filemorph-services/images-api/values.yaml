@@ -1,0 +1,21 @@
+deploymentName: images-api-deployment
+serviceName: images-api
+appLabel: images-api
+appName: images-api
+
+replicaCount: 2
+
+image:
+  repository: dipeshbc/images-api
+  tag: v1
+
+containerPort: 8080
+
+service:
+  type: ClusterIP
+  port: 8080
+  targetPort: 8080
+
+appname_enabled: true
+config_enabled: true
+discovery_enabled: true

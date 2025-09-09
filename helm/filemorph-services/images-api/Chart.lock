@@ -1,0 +1,6 @@
+dependencies:
+- name: filemorph-common
+  repository: file://../../filemorph-common
+  version: 0.1.0
+digest: sha256:faec4793d870ad2b2655f5e36a943cf68f74886258ddfb000f6102b7fe8438f6
+generated: "2025-09-07T23:12:33.856600719-04:00"
